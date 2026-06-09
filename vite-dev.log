@@ -1,0 +1,35 @@
+Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+
+  [32m[1mVITE[22m v6.3.5[39m  [2mready in [0m[1m2710[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5175[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m11:46:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles/index.css, /src/app/App.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\TopHeader.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\auth\LoginPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\SettingsPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\MultiPaymentHandler.tsx[22m
+[2m11:46:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles/index.css, /src/app/App.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\TopHeader.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\auth\LoginPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\SettingsPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\MultiPaymentHandler.tsx[22m
+[2m11:47:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles/index.css, /src/app/App.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\TopHeader.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\auth\LoginPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\SettingsPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\MultiPaymentHandler.tsx[22m
+[2m11:47:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m11:47:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\InventoryPage.tsx, /src/styles/index.css[22m
+[2m11:48:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\TopHeader.tsx, /src/styles/index.css[22m
+[2m11:51:34[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\ProcurementPage.tsx, /src/styles/index.css[22m
+[2m11:51:34[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m12:30:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/types/supplierOrder.ts[22m
+[2m12:31:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m12:32:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\ProcurementPage.tsx, /src/styles/index.css[22m
+[2m12:32:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\SuppliersPage.tsx, /src/styles/index.css[22m
+[2m12:33:23[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m12:34:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\TopHeader.tsx, /src/styles/index.css[22m
+[2m12:34:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\TopHeader.tsx, /src/styles/index.css[22m
+[2m12:34:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\SuppliersPage.tsx, /src/styles/index.css[22m
+[2m12:50:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\InventoryPage.tsx, /src/styles/index.css[22m
+[2m12:50:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\Receipt.tsx, /src/styles/index.css[22m
+[2m13:03:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m13:03:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m13:04:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\InventoryPage.tsx, /src/styles/index.css[22m
+[2m13:04:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles/index.css, /src/app/App.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\TopHeader.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\auth\LoginPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\SettingsPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\MultiPaymentHandler.tsx[22m
+[2m13:05:11[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m13:38:30[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\POSPageEnhanced.tsx, /src/styles/index.css[22m
+[2m13:53:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\POSPageEnhanced.tsx, /src/styles/index.css[22m
+[2m13:53:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\POSPageEnhanced.tsx, /src/styles/index.css[22m
+[2m14:02:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\POSPageEnhanced.tsx, /src/styles/index.css[22m
+[2m14:09:04[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m

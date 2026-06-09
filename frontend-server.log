@@ -1,0 +1,445 @@
+
+  [32m[1mVITE[22m v6.3.5[39m  [2mready in [0m[1m4564[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m09:31:14[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mbackend/backend/products/views.py[22m
+[2m09:31:14[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mbackend/backend/products/views.py[22m
+[2m09:31:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mbackend/backend/products/views.py[22m
+[2m09:32:00[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css, /src/app/components/TopHeader.tsx, /src/app/components/auth/LoginPage.tsx, /src/app/components/pages/SettingsPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\MultiPaymentHandler.tsx[22m
+[2m09:32:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m09:32:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/pages/InventoryPage.tsx, /src/styles/index.css[22m
+[2m09:58:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/404.html[22m
+[2m09:58:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/500.html[22m
+[2m09:58:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/actions.html[22m
+[2m09:58:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/app_index.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/app_list.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/base.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/base_site.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/change_form.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/change_form_object_tools.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/change_list.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/change_list_object_tools.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/change_list_results.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/color_theme_toggle.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/date_hierarchy.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/delete_confirmation.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/delete_selected_confirmation.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/filter.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/index.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/invalid_setup.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/login.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/nav_sidebar.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/object_history.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/pagination.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/popup_response.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/prepopulated_fields_js.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/search_form.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/submit_line.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/auth/user/add_form.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/auth/user/change_password.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/edit_inline/stacked.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/edit_inline/tabular.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/includes/fieldset.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/includes/object_delete_summary.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/widgets/clearable_file_input.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/widgets/date.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/widgets/foreign_key_raw_id.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/widgets/many_to_many_raw_id.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/widgets/radio.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/widgets/related_widget_wrapper.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/widgets/split_datetime.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/widgets/time.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/admin/widgets/url.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/registration/logged_out.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/registration/password_change_done.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/registration/password_change_form.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/registration/password_reset_complete.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/registration/password_reset_confirm.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/registration/password_reset_done.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/registration/password_reset_email.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admin/templates/registration/password_reset_form.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admindocs/templates/admin_doc/bookmarklets.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admindocs/templates/admin_doc/index.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admindocs/templates/admin_doc/missing_docutils.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admindocs/templates/admin_doc/model_detail.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admindocs/templates/admin_doc/model_index.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admindocs/templates/admin_doc/template_detail.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admindocs/templates/admin_doc/template_filter_index.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admindocs/templates/admin_doc/template_tag_index.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admindocs/templates/admin_doc/view_detail.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/admindocs/templates/admin_doc/view_index.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/auth/templates/auth/widgets/read_only_password_hash.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/gis/templates/gis/openlayers.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/postgres/jinja2/postgres/widgets/split_array.html[22m
+[2m09:58:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/contrib/postgres/templates/postgres/widgets/split_array.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/attrs.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/div.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/field.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/label.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/p.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/table.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/ul.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/formsets/div.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/formsets/p.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/formsets/table.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/formsets/ul.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/errors/dict/default.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/errors/dict/ul.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/errors/list/default.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/errors/list/ul.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/attrs.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/checkbox.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/checkbox_option.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/checkbox_select.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/clearable_file_input.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/color.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/date.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/datetime.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/email.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/file.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/hidden.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/input.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/input_option.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/multiple_hidden.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/multiple_input.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/multiwidget.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/number.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/password.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/radio.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/radio_option.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/search.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/select.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/select_date.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/select_option.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/splitdatetime.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/splithiddendatetime.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/tel.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/text.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/textarea.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/time.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/jinja2/django/forms/widgets/url.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/attrs.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/div.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/field.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/label.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/p.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/table.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/ul.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/formsets/div.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/formsets/p.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/formsets/table.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/formsets/ul.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/errors/list/default.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/errors/list/ul.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/errors/dict/default.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/errors/dict/ul.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/attrs.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/checkbox.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/checkbox_option.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/checkbox_select.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/clearable_file_input.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/color.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/date.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/datetime.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/email.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/file.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/hidden.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/input.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/input_option.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/multiple_hidden.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/multiple_input.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/multiwidget.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/number.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/password.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/radio.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/radio_option.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/search.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/select.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/select_date.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/select_option.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/splitdatetime.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/splithiddendatetime.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/tel.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/text.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/textarea.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/time.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/forms/templates/django/forms/widgets/url.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/views/templates/csrf_403.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/views/templates/default_urlconf.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/views/templates/directory_index.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/views/templates/technical_404.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/django/views/templates/technical_500.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/admin.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/api.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/base.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/login.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/login_base.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/raw_data_form.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/admin/detail.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/admin/dict_value.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/admin/list.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/admin/list_value.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/admin/simple_list_value.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/filters/base.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/filters/ordering.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/filters/search.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/inline/checkbox.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/inline/checkbox_multiple.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/inline/dict_field.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/inline/fieldset.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/inline/form.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/inline/input.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/inline/list_field.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/inline/list_fieldset.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/inline/radio.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/inline/select.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/inline/select_multiple.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/inline/textarea.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/pagination/numbers.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/pagination/previous_and_next.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/horizontal/checkbox.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/horizontal/checkbox_multiple.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/horizontal/dict_field.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/horizontal/fieldset.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/horizontal/form.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/horizontal/input.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/horizontal/list_field.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/horizontal/list_fieldset.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/horizontal/radio.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/horizontal/select.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/horizontal/select_multiple.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/horizontal/textarea.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/vertical/checkbox.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/vertical/checkbox_multiple.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/vertical/dict_field.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/vertical/fieldset.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/vertical/form.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/vertical/input.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/vertical/list_field.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/vertical/list_fieldset.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/vertical/radio.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/vertical/select.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/vertical/select_multiple.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/.venv/Lib/site-packages/rest_framework/templates/rest_framework/vertical/textarea.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/manage.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/README.md[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/requirements.txt[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/settings.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/urls.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/admin.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/apps.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/authentication.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/jwt.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/login.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/models.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/permissions.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/serializers.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/tests.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/urls.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/views.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/migrations/0001_initial.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/migrations/0002_alter_customuser_role.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/migrations/0003_alter_customuser_role.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/migrations/0004_customuser_access_tier_customuser_two_factor_code_and_more.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/accounts/migrations/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/admin.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/apps.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/excel.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/models.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/serializers.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/tests.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/urls.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/views.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/management/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/management/commands/seed_demo.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/management/commands/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/migrations/0001_initial.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/migrations/0002_approvalrequest_branch_terminal_offlinesynclog.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/migrations/0003_supplierorderinvoice.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/migrations/0004_appsetting.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/api/migrations/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/audit/admin.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/audit/apps.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/audit/models.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/audit/serializers.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/audit/tests.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/audit/urls.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/audit/views.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/audit/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/audit/migrations/0001_initial.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/audit/migrations/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/config/asgi.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/config/settings.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/config/urls.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/config/wsgi.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/config/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/customers/admin.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/customers/apps.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/customers/models.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/customers/serializers.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/customers/tests.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/customers/urls.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/customers/views.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/customers/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/customers/migrations/0001_initial.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/customers/migrations/0002_customer_address.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/customers/migrations/0003_customer_is_active.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/customers/migrations/0004_customer_account_reference.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/customers/migrations/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/orders/admin.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/orders/apps.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/orders/models.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/orders/serializers.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/orders/tests.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/orders/urls.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/orders/views.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/orders/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/orders/migrations/0001_initial.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/orders/migrations/0002_alter_order_payment_method.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/orders/migrations/0003_order_is_active.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/orders/migrations/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/admin.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/apps.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/models.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/mpesa.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/mpesa_service.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/serializers.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/services.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/tests.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/urls.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/views.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/migrations/0001_initial.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/migrations/0002_payment_amount_received_payment_card_last_four_and_more.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/migrations/0003_payment_is_active.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/migrations/0004_cashdrawer_cashdrawertransaction_mpesatransaction_and_more.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/migrations/0005_paymentnotification_action_url_and_more.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/migrations/0006_notificationchannel_notificationlog_and_more.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/payments/migrations/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/admin.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/apps.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/models.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/serializer.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/serializers.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/tests.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/urls.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/views.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/migrations/0001_initial.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/migrations/0002_product_created_at_product_description_and_more.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/migrations/0003_product_image_url.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/migrations/0004_product_image_data.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/migrations/0005_product_is_active.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/migrations/0006_product_barcode_product_sku.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/migrations/0007_category_product_cost_price_product_minimum_stock_and_more.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/migrations/0008_inventorymovement.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/migrations/0009_supplier_productimage_product_supplier_batch.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/migrations/0010_productunit_taxcode_product_wholesale_price_and_more.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/products/migrations/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/returns/admin.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/returns/apps.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/returns/models.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/returns/serializers.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/returns/tests.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/returns/urls.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/returns/views.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/returns/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/returns/migrations/0001_initial.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/returns/migrations/0002_return_is_active.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/returns/migrations/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/sales/admin.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/sales/apps.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/sales/models.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/sales/serializers.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/sales/tests.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/sales/urls.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/sales/views.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/sales/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/sales/migrations/0001_initial.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/sales/migrations/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/salesapp/admin.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/salesapp/apps.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/salesapp/models.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/salesapp/serializers.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/salesapp/tests.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/salesapp/urls.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/salesapp/views.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/salesapp/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/salesapp/migrations/0001_initial.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/salesapp/migrations/0002_sale_is_active.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/salesapp/migrations/0003_sale_amount_paid_sale_change_due_sale_discount_and_more.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/salesapp/migrations/0004_sale_mpesa_phone_sale_payment_method_and_more.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/salesapp/migrations/0005_sale_cost_total_sale_invoice_number_sale_profit.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/salesapp/migrations/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/templates/accounts[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/templates/login.html[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/users/admin.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/users/api.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/users/apps.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/users/models.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/users/tests.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/users/views.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/users/__init__.py[22m
+[2m09:59:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/POS-BACKEND/users/migrations/__init__.py[22m
+[2m10:03:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mbackend/backend/inventory/models.py[22m
+[2m10:03:06[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mbackend/backend/payments/models.py[22m
+[2m10:03:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mbackend/backend/inventory/serializers.py[22m
+[2m10:03:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mbackend/backend/payments/serializers.py[22m
+[2m10:07:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mbackend/backend/test_file.py[22m
+[2m10:07:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mbackend/backend/test_file.py[22m
+[2m10:07:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mbackend/backend/customers/tests.py[22m
+[2m10:43:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m10:43:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/pages/POSPageEnhanced.tsx, /src/styles/index.css[22m
+[2m10:44:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\CashDrawer.tsx, /src/styles/index.css[22m
+[2m10:45:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m10:45:38[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css, /src/app/components/TopHeader.tsx, /src/app/components/auth/LoginPage.tsx, /src/app/components/pages/SettingsPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\MultiPaymentHandler.tsx[22m
+[2m11:04:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css, /src/app/components/TopHeader.tsx, /src/app/components/auth/LoginPage.tsx, /src/app/components/pages/SettingsPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\MultiPaymentHandler.tsx[22m
+[2m11:04:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/TopHeader.tsx, /src/styles/index.css[22m
+[2m11:05:55[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\TransactionNotification.tsx, /src/styles/index.css[22m
+[2m11:29:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/pages/POSPageEnhanced.tsx, /src/styles/index.css[22m
+[2m11:29:06[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/types/supplierOrder.ts[22m
+[2m11:29:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css, /src/app/components/TopHeader.tsx, /src/app/components/auth/LoginPage.tsx, /src/app/components/pages/SettingsPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\MultiPaymentHandler.tsx[22m
+[2m11:29:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/pages/InventoryPage.tsx, /src/styles/index.css[22m
+[2m11:29:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [33mhmr invalidate [39m[2m/src/app/components/pages/POSPageEnhanced.tsx[22m Could not Fast Refresh ("initialProducts" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m11:29:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m11:29:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/pages/ProcurementPage.tsx, /src/styles/index.css[22m
+[2m11:29:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\SuppliersPage.tsx, /src/styles/index.css[22m
+[2m11:30:04[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m11:30:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/TopHeader.tsx, /src/styles/index.css[22m
+[2m11:33:12[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/TopHeader.tsx, /src/styles/index.css[22m
+[2m11:46:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css, /src/app/components/TopHeader.tsx, /src/app/components/auth/LoginPage.tsx, /src/app/components/pages/SettingsPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\MultiPaymentHandler.tsx[22m
+[2m11:47:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css, /src/app/components/TopHeader.tsx, /src/app/components/auth/LoginPage.tsx, /src/app/components/pages/SettingsPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\MultiPaymentHandler.tsx[22m
+[2m11:47:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m11:47:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/pages/InventoryPage.tsx, /src/styles/index.css[22m
+[2m11:48:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/TopHeader.tsx, /src/styles/index.css[22m
+[2m11:51:34[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/pages/ProcurementPage.tsx, /src/styles/index.css[22m
+[2m11:51:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m12:30:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/app/types/supplierOrder.ts[22m
+[2m12:31:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m12:32:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/pages/ProcurementPage.tsx, /src/styles/index.css[22m
+[2m12:32:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\SuppliersPage.tsx, /src/styles/index.css[22m
+[2m12:33:23[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m12:34:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/TopHeader.tsx, /src/styles/index.css[22m
+[2m12:34:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\pages\SuppliersPage.tsx, /src/styles/index.css[22m
+[2m12:50:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\Receipt.tsx, /src/styles/index.css[22m
+[2m12:50:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\Receipt.tsx, /src/styles/index.css[22m
+[2m13:03:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m13:03:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m13:04:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/pages/InventoryPage.tsx, /src/styles/index.css[22m
+[2m13:04:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css, /src/app/components/TopHeader.tsx, /src/app/components/auth/LoginPage.tsx, /src/app/components/pages/SettingsPage.tsx, /@fs/C:\Users\hp\Desktop\POS Admin Dashboard UI\src\app\components\MultiPaymentHandler.tsx[22m
+[2m13:05:11[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m13:38:30[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/pages/POSPageEnhanced.tsx, /src/styles/index.css[22m
+[2m13:38:30[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/pages/POSPageEnhanced.tsx, /src/styles/index.css[22m
+[2m13:38:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [33mhmr invalidate [39m[2m/src/app/components/pages/POSPageEnhanced.tsx[22m Could not Fast Refresh ("initialProducts" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m13:38:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m13:53:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/pages/POSPageEnhanced.tsx, /src/styles/index.css[22m
+[2m13:53:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [33mhmr invalidate [39m[2m/src/app/components/pages/POSPageEnhanced.tsx[22m Could not Fast Refresh ("initialProducts" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m13:53:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m14:02:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/pages/POSPageEnhanced.tsx, /src/styles/index.css[22m
+[2m14:02:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [33mhmr invalidate [39m[2m/src/app/components/pages/POSPageEnhanced.tsx[22m Could not Fast Refresh ("initialProducts" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m14:02:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
+[2m14:07:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/components/pages/InventoryPage.tsx, /src/styles/index.css[22m
+[2m14:09:04[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/app/App.tsx, /src/styles/index.css[22m
